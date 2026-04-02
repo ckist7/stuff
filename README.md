@@ -5,7 +5,7 @@ import requests
        import os
        import xml.etree.ElementTree as ET
      
-       WEBHOOK = "https://discord.com/api/webhooks/1481300360705609970/nAVFEWBo4VGDCnlDnVa0UfYRzSyMiN5-EmcA88CXNdZ396nN9OGArYquhNXJXdcWQ2KO"
+       WEBHOOK = "webhook.url"
      
       BBC_URL = "https://www.bbc.com"
     
